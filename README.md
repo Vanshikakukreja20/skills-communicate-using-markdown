@@ -1,4 +1,4 @@
-<header>
+<This is Merge Conflict and Showing its resolvation>
 
 <!--
   <<< Author notes: Course header >>>
